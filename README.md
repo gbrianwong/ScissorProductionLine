@@ -17,10 +17,10 @@ Needs Python 3.12 or older (pinned PyTorch).
 
     cd defect_detection
     pip install -r requirements.txt
-    python pipelines/train_pipeline.py   # optional: retrain (a model.pt is included in the zip)
+    python pipelines/train_pipeline.py  
     cd ..
     python hmi.py
-
+```python pipelines/train_pipeline.py``` is optional as model.pt is already in the folder "defect_detection/artifacts"
 ## Temperature Monitoring (Optional)
 
 1. Install Docker
